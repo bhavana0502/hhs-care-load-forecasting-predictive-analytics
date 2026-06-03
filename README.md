@@ -163,7 +163,7 @@ The dashboard includes:
 
 ## Author
 
-**Syed Kaif**
+**Sherolla Bhavana**
 Master’s in Data Science
 
 
